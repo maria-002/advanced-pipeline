@@ -1,0 +1,14 @@
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\bin\Debug\net8.0\AdvancedCalculator.exe
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\bin\Debug\net8.0\AdvancedCalculator.deps.json
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\bin\Debug\net8.0\AdvancedCalculator.runtimeconfig.json
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\bin\Debug\net8.0\AdvancedCalculator.dll
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\bin\Debug\net8.0\AdvancedCalculator.pdb
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.AssemblyInfoInputs.cache
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.AssemblyInfo.cs
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.csproj.CoreCompileInputs.cache
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.dll
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\refint\AdvancedCalculator.dll
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.pdb
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\AdvancedCalculator.genruntimeconfig.cache
+C:\Users\1\AdvancedPipeline\src\AdvancedCalculator\obj\Debug\net8.0\ref\AdvancedCalculator.dll

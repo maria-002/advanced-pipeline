@@ -1,0 +1,44 @@
+name: Release Pipeline
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  create-release:
+    name: Создание релиза
+    runs-on: ubuntu-latest
+    steps:
+      - name: Загружаем код
+        uses: actions/checkout@v4
+
+      - name: Устанавливаем .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.x'
+
+      - name: Восстанавливаем пакеты
+        run: dotnet restore
+
+      - name: Собираем Release версию
+        run: dotnet build src/AdvancedCalculator --configuration Release --no-restore
+
+      - name: Публикуем приложение
+        run: |
+          dotnet publish src/AdvancedCalculator \
+            -c Release \
+            -o ./publish \
+            --self-contained false
+
+      - name: Создаём архив
+        run: |
+          cd publish
+          zip -r ../calculator-${{ github.ref_name }}.zip .
+          cd ..
+
+      - name: Загружаем артефакты в релиз
+        uses: softprops/action-gh-release@v1
+        with:
+          files: calculator-${{ github.ref_name }}.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
